@@ -1,0 +1,19 @@
+# Anything that could leak secrets
+.env
+.env.*
+!.env.example
+*.key
+*_secret*
+*credentials*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+
+# Python venv (本 repo 不该有，但保险)
+.venv/
+__pycache__/
+*.pyc

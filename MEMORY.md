@@ -1,0 +1,1 @@
+- [TradingAgents install](tradingagents-install.md) — repo at projects\TradingAgents, uv + Python 3.12 (NOT --frozen, NOT 3.13), skill at ~/.claude/skills/tradingagents
